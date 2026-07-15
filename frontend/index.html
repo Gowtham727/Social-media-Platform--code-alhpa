@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus | Feed</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="brand">Nexus</a>
+        <ul>
+            <li><a href="index.html">Feed</a></li>
+            <li><a href="profile.html" id="nav-profile">Profile</a></li>
+            <li><a href="#" id="nav-logout">Logout</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="glass-container" style="margin-bottom: 32px;">
+            <h3>Create a Post</h3>
+            <textarea id="post-content" rows="3" placeholder="What's on your mind?"></textarea>
+            <button id="btn-post">Post</button>
+        </div>
+
+        <div id="feed-container">
+            <!-- Posts will be injected here via JS -->
+        </div>
+    </main>
+
+    <script src="js/api.js"></script>
+    <script src="js/feed.js"></script>
+</body>
+</html>

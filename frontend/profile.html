@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus | Profile</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="brand">Nexus</a>
+        <ul>
+            <li><a href="index.html">Feed</a></li>
+            <li><a href="profile.html" id="nav-profile">Profile</a></li>
+            <li><a href="#" id="nav-logout">Logout</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="glass-container" style="margin-bottom: 32px;">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+                <h2 id="profile-username" style="color: var(--accent-color);">Loading...</h2>
+                <button id="btn-follow" style="display: none;">Follow</button>
+            </div>
+            <p id="profile-bio" style="margin: 12px 0; color: var(--text-secondary);"></p>
+            <div style="display: flex; gap: 24px; margin-top: 16px;">
+                <div><strong id="profile-followers">0</strong> Followers</div>
+                <div><strong id="profile-following">0</strong> Following</div>
+            </div>
+        </div>
+
+        <div id="profile-posts-container">
+            <!-- User's Posts will be injected here via JS -->
+        </div>
+    </main>
+
+    <script src="js/api.js"></script>
+    <script src="js/profile.js"></script>
+</body>
+</html>
